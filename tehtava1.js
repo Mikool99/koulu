@@ -9,12 +9,14 @@ for (let r = 0; (r < 10);r++) {
 
 // Tehtävä 4 b)
 
+/*
 let r = 0
 while (r < 10) {
     console.log("The number is " + r)
     r++;
 }
 
+*/
 // Tehtävä 3
 
 /*
